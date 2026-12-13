@@ -25,7 +25,7 @@ crates/seqfw-cli/    # the `seqfw` binary (clap; human + --json output, exit cod
 crates/seqfw-py/     # PyO3/maturin bindings → the `seqfw` Python module
 benchmark/           # reproducible ASAN security benchmark (patch-gated corpus)
 corpus/              # small pass/fail fixtures used by tests and the README
-docs/superpowers/    # design spec (the "why") + build plans (the "how")
+docs/design/         # design spec: the "why", with cited references
 ```
 
 `default-members` excludes `seqfw-py`, so the Rust gate (`cargo …`) skips it; the

@@ -186,5 +186,5 @@ bcftools view → kstring.c:156:21: runtime error: applying zero offset to null 
 ## Project
 
 - **Contributing:** [CONTRIBUTING.md](CONTRIBUTING.md) · **Security policy:** [SECURITY.md](SECURITY.md) · **Conduct:** [CODE_OF_CONDUCT.md](CODE_OF_CONDUCT.md)
-- **Design & rationale:** `docs/design/` (every empirical claim is cited in the References) · **Build plans:** `docs/superpowers/plans/`
+- **Design & rationale:** `docs/design/` (every empirical claim is cited in the References)
 - **License:** [Apache-2.0](LICENSE)
